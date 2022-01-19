@@ -1,1 +1,1 @@
-![Diagram](https://1drv.ms/u/s!AqM7aA70xdjnjlYyrF7pACZExQfR)
+https://1drv.ms/u/s!AqM7aA70xdjnjlYyrF7pACZExQfR
